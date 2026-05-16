@@ -15,8 +15,6 @@ Small Python tool to extract the total page count from a PDF URL or a local PDF 
 pip install -r requirements.txt
 ```
 
-> On Windows, use `py -3.12` if your default `python` is not Python 3.12.
-
 ## Usage
 
 Single URL:
@@ -80,7 +78,7 @@ The CSV now captures whether the count came from `pypdf` or the fallback heurist
 ## Recommended command
 
 ```bash
-cd "c:\Users\GoreMethi\Data Science Projects\pdf-page-count-extractor"
+cd "c:\path\to\repo\pdf-page-count-extractor"
 py -3.12 pdf_page_count.py --input-csv test_urls.csv --output-csv test_results.csv \
   --user-agent "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36" \
   --timeout 120 \
